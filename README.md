@@ -25,7 +25,7 @@ erDiagram
     string Unit
   }
   IngredientPrice {
-    int IngredientId FK
+    int Id PK
     string Ingredient FK
     string Supplier
     DateTime Date
