@@ -3,14 +3,24 @@ using System.ComponentModel.DataAnnotations.Schema;
 namespace KekiManager.Data;
 
 // An ingredient or supply you buy (also packaging: boxes, bases, toppers)
-public class Ingredient
+public class Ingredients
 {
     public int Id { get; set; }
     public string Name { get; set; } = "";
     public string Category { get; set; } = "";   // e.g. Dairy, Chocolate, Packaging
     public string Unit { get; set; } = "kg";      // "kg" or "unit"
-    public decimal PackagePrice { get; set; }     // price of the package you buy
-    public decimal PackageSize { get; set; }      // size of that package, in Unit
+    public List<IngredientPrice> Prices { get; set; } = new();
+}
+
+public class IngredientPrice
+{
+    public int Id { get; set; }
+    public int IngredientId { get; set; }
+    public Ingredients? Ingredient { get; set; }
+    public DateTime Date { get; set; } = DateTime.Today;
+    public string? Supplier { get; set; }
+    public decimal PackagePrice { get; set; }
+    public decimal PackageSize { get; set; }
 
     [NotMapped]
     public decimal CostPerUnit => PackageSize > 0 ? PackagePrice / PackageSize : 0;
@@ -55,7 +65,7 @@ public class RecipeItem
     public RecipeSize? RecipeSize { get; set; }
 
     public int? IngredientId { get; set; }
-    public Ingredient? Ingredient { get; set; }
+    public Ingredients? Ingredient { get; set; }
 
     public int? SubRecipeSizeId { get; set; }
     public RecipeSize? SubRecipeSize { get; set; }

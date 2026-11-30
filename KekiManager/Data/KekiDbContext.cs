@@ -6,7 +6,8 @@ public class KekiDbContext : DbContext
 {
     public KekiDbContext(DbContextOptions<KekiDbContext> options) : base(options) { }
 
-    public DbSet<Ingredient> Ingredients => Set<Ingredient>();
+    public DbSet<Ingredients> Ingredients => Set<Ingredients>();
+    public DbSet<IngredientPrice> IngredientPrices => Set<IngredientPrice>();
     public DbSet<LaborRate> LaborRates => Set<LaborRate>();
     public DbSet<Recipe> Recipes => Set<Recipe>();
     public DbSet<RecipeSize> RecipeSizes => Set<RecipeSize>();

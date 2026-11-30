@@ -52,12 +52,6 @@ namespace KekiManager.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
-                    b.Property<decimal>("PackagePrice")
-                        .HasColumnType("TEXT");
-
-                    b.Property<decimal>("PackageSize")
-                        .HasColumnType("TEXT");
-
                     b.Property<string>("Unit")
                         .IsRequired()
                         .HasColumnType("TEXT");
@@ -65,6 +59,34 @@ namespace KekiManager.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Ingredients");
+                });
+
+            modelBuilder.Entity("KekiManager.Data.IngredientPrice", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<DateTime>("Date")
+                        .HasColumnType("TEXT");
+
+                    b.Property<int>("IngredientId")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<decimal>("PackagePrice")
+                        .HasColumnType("TEXT");
+
+                    b.Property<decimal>("PackageSize")
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("Supplier")
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("IngredientId");
+
+                    b.ToTable("IngredientPrices");
                 });
 
             modelBuilder.Entity("KekiManager.Data.LaborRate", b =>
@@ -238,6 +260,17 @@ namespace KekiManager.Migrations
                     b.ToTable("RecipeSizes");
                 });
 
+            modelBuilder.Entity("KekiManager.Data.IngredientPrice", b =>
+                {
+                    b.HasOne("KekiManager.Data.Ingredient", "Ingredient")
+                        .WithMany("Prices")
+                        .HasForeignKey("IngredientId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Ingredient");
+                });
+
             modelBuilder.Entity("KekiManager.Data.Order", b =>
                 {
                     b.HasOne("KekiManager.Data.Customer", "Customer")
@@ -320,6 +353,11 @@ namespace KekiManager.Migrations
             modelBuilder.Entity("KekiManager.Data.Customer", b =>
                 {
                     b.Navigation("Orders");
+                });
+
+            modelBuilder.Entity("KekiManager.Data.Ingredient", b =>
+                {
+                    b.Navigation("Prices");
                 });
 
             modelBuilder.Entity("KekiManager.Data.Order", b =>

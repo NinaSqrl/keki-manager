@@ -10,18 +10,25 @@ Built with C#, ASP.NET Core (Blazor), Entity Framework Core and SQLite. Work in 
 erDiagram
   Recipe ||--o{ RecipeSize : "has sizes"
   RecipeSize ||--o{ RecipeItem : "contains"
-  Ingredient |o--o{ RecipeItem : "used in"
+  Ingredients |o--o{ RecipeItem : "used in"
+  IngredientPrice ||o--o{ RecipeItem : "has prices"
   RecipeSize |o--o{ RecipeItem : "sub-recipe"
   LaborRate |o--o{ RecipeSize : "labor cost"
   RecipeSize |o--o{ Product : "sold as"
   Customer |o--o{ Order : "places"
   Order ||--o{ OrderItem : "contains"
   Product ||--o{ OrderItem : "appears in"
-  Ingredient {
+  Ingredients {
     int Id PK
     string Name
     string Category
     string Unit
+  }
+  IngredientPrice {
+    int Id FK
+    string Ingredient
+    string Supplier
+    DateTime Date
     decimal PackagePrice
     decimal PackageSize
   }
