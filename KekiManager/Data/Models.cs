@@ -43,7 +43,12 @@ public class LaborRate
     public string Role { get; set; } = "";
     public decimal HourlyRate { get; set; }
 }
-
+public class Size
+{
+    public int Id { get; set; }
+    public string Name { get; set; } = "";   // e.g. "14cm", "20cm", "24x24", "XXL"
+    public List<RecipeSize> RecipeSizes { get; set; } = new();
+}
 // A recipe, e.g. "Cheesecake NY"
 public class Recipe
 {

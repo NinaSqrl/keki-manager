@@ -267,13 +267,33 @@ namespace KekiManager.Migrations
                     b.Property<int>("RecipeId")
                         .HasColumnType("INTEGER");
 
+                    b.Property<int?>("SizeId")
+                        .HasColumnType("INTEGER");
+
                     b.HasKey("Id");
 
                     b.HasIndex("LaborRateId");
 
                     b.HasIndex("RecipeId");
 
+                    b.HasIndex("SizeId");
+
                     b.ToTable("RecipeSizes");
+                });
+
+            modelBuilder.Entity("KekiManager.Data.Size", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Sizes");
                 });
 
             modelBuilder.Entity("KekiManager.Data.IngredientPrice", b =>
@@ -372,6 +392,10 @@ namespace KekiManager.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
+                    b.HasOne("KekiManager.Data.Size", null)
+                        .WithMany("RecipeSizes")
+                        .HasForeignKey("SizeId");
+
                     b.Navigation("LaborRate");
 
                     b.Navigation("Recipe");
@@ -405,6 +429,11 @@ namespace KekiManager.Migrations
             modelBuilder.Entity("KekiManager.Data.RecipeSize", b =>
                 {
                     b.Navigation("Items");
+                });
+
+            modelBuilder.Entity("KekiManager.Data.Size", b =>
+                {
+                    b.Navigation("RecipeSizes");
                 });
 #pragma warning restore 612, 618
         }

@@ -16,6 +16,7 @@ erDiagram
   RecipeSize |o--o{ RecipeItem : "sub-recipe"
   LaborRate |o--o{ RecipeSize : "labor cost"
   RecipeSize |o--o{ Product : "sold as"
+  Size ||--o{ RecipeSize : "used by"
   Customer |o--o{ Order : "places"
   Order ||--o{ OrderItem : "contains"
   Product ||--o{ OrderItem : "appears in"
@@ -35,7 +36,7 @@ erDiagram
   }
   Category{
     int Id PK
-   string Name
+    string Name
   }
   LaborRate {
     int Id PK
@@ -50,10 +51,14 @@ erDiagram
   RecipeSize {
     int Id PK
     int RecipeId FK
-    string Name
+    int SizeId FK
     int Portions
     decimal LaborHours
     int LaborRateId FK
+  }
+  Size{
+    int Id PK 
+    string Name
   }
   RecipeItem {
     int Id PK
