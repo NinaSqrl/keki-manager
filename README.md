@@ -11,6 +11,7 @@ erDiagram
   Recipe ||--o{ RecipeSize : "has sizes"
   RecipeSize ||--o{ RecipeItem : "contains"
   Ingredients |o--o{ RecipeItem : "used in"
+  Category ||--o{ Ingredients : "groups"
   Ingredients ||--o{ IngredientPrice : "has prices"
   RecipeSize |o--o{ RecipeItem : "sub-recipe"
   LaborRate |o--o{ RecipeSize : "labor cost"
@@ -21,7 +22,7 @@ erDiagram
   Ingredients {
     int Id PK
     string Name
-    string Category
+    int CategoryId FK
     string Unit
   }
   IngredientPrice {
@@ -31,6 +32,10 @@ erDiagram
     DateTime Date
     decimal PackagePrice
     decimal PackageSize
+  }
+  Category{
+    int Id PK
+   string Name
   }
   LaborRate {
     int Id PK
