@@ -73,6 +73,7 @@ erDiagram
     int RecipeSizeId FK
     decimal Price
     bool Active
+    decimal RecipeFraction
   }
   Customer {
     int Id PK
