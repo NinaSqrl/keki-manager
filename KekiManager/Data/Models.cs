@@ -3,11 +3,21 @@ using System.ComponentModel.DataAnnotations.Schema;
 namespace KekiManager.Data;
 
 // An ingredient or supply you buy (also packaging: boxes, bases, toppers)
+public class Category
+{
+    public int Id { get; set; }
+    public string Name { get; set; } = "";
+    public List<Ingredients> Ingredients { get; set; } = new();
+}
+
+
+
 public class Ingredients
 {
     public int Id { get; set; }
     public string Name { get; set; } = "";
-    public string Category { get; set; } = "";   // e.g. Dairy, Chocolate, Packaging
+    public int CategoryId { get; set; }
+    public Category? Category { get; set; }
     public string Unit { get; set; } = "kg";      // "kg" or "unit"
     public List<IngredientPrice> Prices { get; set; } = new();
 }

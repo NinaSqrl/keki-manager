@@ -8,6 +8,7 @@ public class KekiDbContext : DbContext
 
     public DbSet<Ingredients> Ingredients => Set<Ingredients>();
     public DbSet<IngredientPrice> IngredientPrices => Set<IngredientPrice>();
+    public DbSet<Category> Categories => Set<Category>();
     public DbSet<LaborRate> LaborRates => Set<LaborRate>();
     public DbSet<Recipe> Recipes => Set<Recipe>();
     public DbSet<RecipeSize> RecipeSizes => Set<RecipeSize>();

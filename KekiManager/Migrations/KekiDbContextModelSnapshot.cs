@@ -17,6 +17,21 @@ namespace KekiManager.Migrations
 #pragma warning disable 612, 618
             modelBuilder.HasAnnotation("ProductVersion", "10.0.15");
 
+            modelBuilder.Entity("KekiManager.Data.Category", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Categories");
+                });
+
             modelBuilder.Entity("KekiManager.Data.Customer", b =>
                 {
                     b.Property<int>("Id")
@@ -36,29 +51,6 @@ namespace KekiManager.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Customers");
-                });
-
-            modelBuilder.Entity("KekiManager.Data.Ingredient", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("INTEGER");
-
-                    b.Property<string>("Category")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
-                    b.Property<string>("Name")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
-                    b.Property<string>("Unit")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
-                    b.HasKey("Id");
-
-                    b.ToTable("Ingredients");
                 });
 
             modelBuilder.Entity("KekiManager.Data.IngredientPrice", b =>
@@ -87,6 +79,30 @@ namespace KekiManager.Migrations
                     b.HasIndex("IngredientId");
 
                     b.ToTable("IngredientPrices");
+                });
+
+            modelBuilder.Entity("KekiManager.Data.Ingredients", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("CategoryId")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("Unit")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CategoryId");
+
+                    b.ToTable("Ingredients");
                 });
 
             modelBuilder.Entity("KekiManager.Data.LaborRate", b =>
@@ -262,13 +278,24 @@ namespace KekiManager.Migrations
 
             modelBuilder.Entity("KekiManager.Data.IngredientPrice", b =>
                 {
-                    b.HasOne("KekiManager.Data.Ingredient", "Ingredient")
+                    b.HasOne("KekiManager.Data.Ingredients", "Ingredient")
                         .WithMany("Prices")
                         .HasForeignKey("IngredientId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
                     b.Navigation("Ingredient");
+                });
+
+            modelBuilder.Entity("KekiManager.Data.Ingredients", b =>
+                {
+                    b.HasOne("KekiManager.Data.Category", "Category")
+                        .WithMany("Ingredients")
+                        .HasForeignKey("CategoryId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Category");
                 });
 
             modelBuilder.Entity("KekiManager.Data.Order", b =>
@@ -310,7 +337,7 @@ namespace KekiManager.Migrations
 
             modelBuilder.Entity("KekiManager.Data.RecipeItem", b =>
                 {
-                    b.HasOne("KekiManager.Data.Ingredient", "Ingredient")
+                    b.HasOne("KekiManager.Data.Ingredients", "Ingredient")
                         .WithMany()
                         .HasForeignKey("IngredientId")
                         .OnDelete(DeleteBehavior.Restrict);
@@ -350,12 +377,17 @@ namespace KekiManager.Migrations
                     b.Navigation("Recipe");
                 });
 
+            modelBuilder.Entity("KekiManager.Data.Category", b =>
+                {
+                    b.Navigation("Ingredients");
+                });
+
             modelBuilder.Entity("KekiManager.Data.Customer", b =>
                 {
                     b.Navigation("Orders");
                 });
 
-            modelBuilder.Entity("KekiManager.Data.Ingredient", b =>
+            modelBuilder.Entity("KekiManager.Data.Ingredients", b =>
                 {
                     b.Navigation("Prices");
                 });
