@@ -188,6 +188,9 @@ namespace KekiManager.Migrations
                     b.Property<decimal>("Price")
                         .HasColumnType("TEXT");
 
+                    b.Property<decimal>("RecipeFraction")
+                        .HasColumnType("TEXT");
+
                     b.Property<int?>("RecipeSizeId")
                         .HasColumnType("INTEGER");
 
@@ -257,17 +260,13 @@ namespace KekiManager.Migrations
                     b.Property<int?>("LaborRateId")
                         .HasColumnType("INTEGER");
 
-                    b.Property<string>("Name")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
                     b.Property<int>("Portions")
                         .HasColumnType("INTEGER");
 
                     b.Property<int>("RecipeId")
                         .HasColumnType("INTEGER");
 
-                    b.Property<int?>("SizeId")
+                    b.Property<int>("SizeId")
                         .HasColumnType("INTEGER");
 
                     b.HasKey("Id");
@@ -392,13 +391,17 @@ namespace KekiManager.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("KekiManager.Data.Size", null)
+                    b.HasOne("KekiManager.Data.Size", "Size")
                         .WithMany("RecipeSizes")
-                        .HasForeignKey("SizeId");
+                        .HasForeignKey("SizeId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
 
                     b.Navigation("LaborRate");
 
                     b.Navigation("Recipe");
+
+                    b.Navigation("Size");
                 });
 
             modelBuilder.Entity("KekiManager.Data.Category", b =>

@@ -1,0 +1,603 @@
+recipe,size,ingredient,sub_recipe,sub_recipe_size,quantity
+New York cheesecake,22cm,Galletitas dulces,,,240
+New York cheesecake,22cm,Manteca,,,100
+New York cheesecake,22cm,Licor de naranjas,,,15
+New York cheesecake,22cm,Queso crema,,,750
+New York cheesecake,22cm,Azúcar,,,150
+New York cheesecake,22cm,Almidón de maíz,,,20
+New York cheesecake,22cm,Yema de huevo,,,1
+New York cheesecake,22cm,Huevo,,,2
+New York cheesecake,22cm,Crema de leche,,,180
+New York cheesecake,22cm,Esencia de vainilla,,,15
+New York cheesecake,22cm,Jugo de limón,,,15
+Curd de maracuyá,18cm,Yema de huevo,,,5
+Curd de maracuyá,22cm,Yema de huevo,,,5
+Curd de maracuyá,18cm,Azúcar,,,80
+Curd de maracuyá,22cm,Azúcar,,,100
+Curd de maracuyá,18cm,Manteca,,,65
+Curd de maracuyá,22cm,Manteca,,,80
+Curd de maracuyá,18cm,Jugo de maracuyá,,,65
+Curd de maracuyá,22cm,Jugo de maracuyá,,,80
+Orange amenity cake,Industrial,Manteca,,,455
+Orange amenity cake,24cm,Manteca,,,90
+Orange amenity cake,Industrial,Azúcar,,,1400
+Orange amenity cake,24cm,Azúcar,,,280
+Orange amenity cake,Industrial,Naranja (ralladura),,,6
+Orange amenity cake,24cm,Naranja (ralladura),,,2
+Orange amenity cake,Industrial,Huevo,,,18
+Orange amenity cake,24cm,Huevo,,,4
+Orange amenity cake,Industrial,Crème fraîche,,,600
+Orange amenity cake,24cm,Crème fraîche,,,120
+Orange amenity cake,Industrial,Harina 0000,,,1190
+Orange amenity cake,24cm,Harina 0000,,,240
+Orange amenity cake,Industrial,Polvo de hornear,,,40
+Orange amenity cake,24cm,Polvo de hornear,,,8
+Orange amenity cake,Industrial,Cáscara de naranja confitada,,,500
+Orange amenity cake,24cm,Cáscara de naranja confitada,,,100
+Chocolate chip cookies,Industrial,Manteca,,,1135
+Chocolate chip cookies,24 u,Manteca,,,115
+Chocolate chip cookies,Industrial,Azúcar,,,890
+Chocolate chip cookies,24 u,Azúcar,,,90
+Chocolate chip cookies,Industrial,Azúcar rubio,,,890
+Chocolate chip cookies,24 u,Azúcar rubio,,,90
+Chocolate chip cookies,Industrial,Trimoline,,,200
+Chocolate chip cookies,24 u,Miel,,,20
+Chocolate chip cookies,Industrial,Huevo,,,9
+Chocolate chip cookies,24 u,Huevo,,,1
+Chocolate chip cookies,Industrial,Pasta de vainilla,,,70
+Chocolate chip cookies,24 u,Pasta de vainilla,,,7
+Chocolate chip cookies,Industrial,Harina 0000,,,1880
+Chocolate chip cookies,24 u,Harina 0000,,,190
+Chocolate chip cookies,Industrial,Sal,,,35
+Chocolate chip cookies,24 u,Sal,,,3
+Chocolate chip cookies,Industrial,Bicarbonato de sodio,,,30
+Chocolate chip cookies,24 u,Bicarbonato de sodio,,,3
+Chocolate chip cookies,Industrial,Chips de chocolate,,,2270
+Chocolate chip cookies,24 u,Chips de chocolate,,,230
+Blueberry muffins (sin gluten),Industrial,Azúcar,,,900
+Blueberry muffins (sin gluten),12 u,Azúcar,,,225
+Blueberry muffins (sin gluten),Industrial,Sal,,,15
+Blueberry muffins (sin gluten),12 u,Sal,,,4
+Blueberry muffins (sin gluten),Industrial,Aceite neutro,,,750
+Blueberry muffins (sin gluten),12 u,Aceite neutro,,,190
+Blueberry muffins (sin gluten),Industrial,Huevo,,,5
+Blueberry muffins (sin gluten),12 u,Huevo,,,1
+Blueberry muffins (sin gluten),Industrial,Pasta de vainilla,,,5
+Blueberry muffins (sin gluten),12 u,Pasta de vainilla,,,1
+Blueberry muffins (sin gluten),Industrial,Crema ácida,,,565
+Blueberry muffins (sin gluten),12 u,Crema ácida,,,145
+Blueberry muffins (sin gluten),Industrial,Buttermilk,,,900
+Blueberry muffins (sin gluten),12 u,Buttermilk,,,225
+Blueberry muffins (sin gluten),Industrial,Limón (ralladura),,,4
+Blueberry muffins (sin gluten),12 u,Limón (ralladura),,,1
+Blueberry muffins (sin gluten),Industrial,Harina sin gluten,,,1815
+Blueberry muffins (sin gluten),12 u,Harina sin gluten,,,450
+Blueberry muffins (sin gluten),Industrial,Polvo de hornear,,,60
+Blueberry muffins (sin gluten),12 u,Polvo de hornear,,,15
+Blueberry muffins (sin gluten),Industrial,Arándanos,,,850
+Blueberry muffins (sin gluten),12 u,Arándanos,,,210
+Chocolate chunk muffins (sin gluten),Industrial,Azúcar,,,900
+Chocolate chunk muffins (sin gluten),Industrial,Sal,,,15
+Chocolate chunk muffins (sin gluten),Industrial,Aceite neutro,,,800
+Chocolate chunk muffins (sin gluten),Industrial,Huevo,,,5
+Chocolate chunk muffins (sin gluten),Industrial,Pasta de vainilla,,,5
+Chocolate chunk muffins (sin gluten),Industrial,Crema ácida,,,640
+Chocolate chunk muffins (sin gluten),Industrial,Buttermilk,,,950
+Chocolate chunk muffins (sin gluten),Industrial,Limón (ralladura),,,4
+Chocolate chunk muffins (sin gluten),Industrial,Harina sin gluten,,,1815
+Chocolate chunk muffins (sin gluten),Industrial,Polvo de hornear,,,60
+Chocolate chunk muffins (sin gluten),Industrial,Cacao en polvo,,,180
+Chocolate chunk muffins (sin gluten),Industrial,Chips de chocolate,,,670
+Tuiles de sésamo,Industrial,Manteca,,,680
+Tuiles de sésamo,Industrial,Azúcar,,,340
+Tuiles de sésamo,Industrial,Azúcar rubio,,,340
+Tuiles de sésamo,Industrial,Jarabe de maíz claro,,,1360
+Tuiles de sésamo,Industrial,Harina 0000,,,600
+Tuiles de sésamo,Industrial,Sésamo negro,,,415
+Tuiles de sésamo,Industrial,Sésamo blanco,,,415
+Coulis de damasco,Batch 1.2 L,Puré de durazno/damasco,,,1000
+Coulis de damasco,Batch 1.2 L,Azúcar,,,160
+Coulis de damasco,Batch 1.2 L,Agar agar,,,8
+Coulis de damasco,Batch 1.2 L,Gelatina sin sabor,,,8
+Cheesecake base neutra,11 u,Jugo de limón,,,8
+Cheesecake base neutra,11 u,Queso crema,,,300
+Cheesecake base neutra,11 u,Azúcar,,,75
+Cheesecake base neutra,11 u,Crema de leche,,,90
+Cheesecake base neutra,11 u,Pasta de vainilla,,,3
+Cheesecake base neutra,11 u,Masa de gelatina,,,11
+Cheesecake crema chocolate,11 u,,Cheesecake base neutra,11 u,1
+Cheesecake crema chocolate,11 u,Chocolate semi amargo,,,5
+Cheesecake crema dulce de leche,11 u,,Cheesecake base neutra,11 u,1
+Cheesecake crema dulce de leche,11 u,Dulce de leche,,,50
+WCCF chocolate amargo,Batch 2.8 L,Chocolate semi amargo,,,1200
+WCCF chocolate amargo,Batch 2.8 L,Crème fraîche,,,1200
+WCCF chocolate amargo,Batch 2.8 L,Crema de leche,,,1200
+WCCF chocolate amargo,Batch 2.8 L,Gelatina sin sabor,,,32
+WCCF chocolate amargo,Batch 2.8 L,Glucosa,,,160
+WCCF chocolate amargo,Batch 2.8 L,Agua,,,160
+WCCF chocolate con leche,Batch 2.8 L,Chocolate con leche,,,960
+WCCF chocolate con leche,Batch 2.8 L,Crème fraîche,,,1200
+WCCF chocolate con leche,Batch 2.8 L,Crema de leche,,,1200
+WCCF chocolate con leche,Batch 2.8 L,Gelatina sin sabor,,,28
+WCCF chocolate con leche,Batch 2.8 L,Glucosa,,,140
+WCCF chocolate con leche,Batch 2.8 L,Agua,,,140
+Budín chocolate chips (harina 0000),15 u,Azúcar,,,150
+Budín chocolate chips (harina 0000),15 u,Sal,,,3
+Budín chocolate chips (harina 0000),15 u,Aceite neutro,,,130
+Budín chocolate chips (harina 0000),15 u,Huevo,,,1
+Budín chocolate chips (harina 0000),15 u,Pasta de vainilla,,,1
+Budín chocolate chips (harina 0000),15 u,Crema ácida,,,105
+Budín chocolate chips (harina 0000),15 u,Leche,,,155
+Budín chocolate chips (harina 0000),15 u,Harina 0000,,,300
+Budín chocolate chips (harina 0000),15 u,Polvo de hornear,,,10
+Budín chocolate chips (harina 0000),15 u,Cacao en polvo,,,30
+Budín chocolate chips (harina 0000),15 u,Chips de chocolate,,,110
+Budín limón y arándanos (harina 0000),15 u,Azúcar,,,150
+Budín limón y arándanos (harina 0000),15 u,Sal,,,3
+Budín limón y arándanos (harina 0000),15 u,Aceite neutro,,,125
+Budín limón y arándanos (harina 0000),15 u,Huevo,,,1
+Budín limón y arándanos (harina 0000),15 u,Pasta de vainilla,,,1
+Budín limón y arándanos (harina 0000),15 u,Crema ácida,,,95
+Budín limón y arándanos (harina 0000),15 u,Leche,,,150
+Budín limón y arándanos (harina 0000),15 u,Harina 0000,,,300
+Budín limón y arándanos (harina 0000),15 u,Polvo de hornear,,,10
+Budín limón y arándanos (harina 0000),15 u,Arándanos,,,100
+Budín vainilla chips (harina 0000),15 u,Azúcar,,,150
+Budín vainilla chips (harina 0000),15 u,Sal,,,3
+Budín vainilla chips (harina 0000),15 u,Aceite neutro,,,125
+Budín vainilla chips (harina 0000),15 u,Huevo,,,1
+Budín vainilla chips (harina 0000),15 u,Pasta de vainilla,,,5
+Budín vainilla chips (harina 0000),15 u,Crema ácida,,,95
+Budín vainilla chips (harina 0000),15 u,Leche,,,150
+Budín vainilla chips (harina 0000),15 u,Harina 0000,,,300
+Budín vainilla chips (harina 0000),15 u,Polvo de hornear,,,10
+Budín vainilla chips (harina 0000),15 u,Chips de chocolate,,,120
+Ganache chocolate amargo con dulce de leche,24 semiesferas,Chocolate semi amargo,,,120
+Ganache chocolate amargo con dulce de leche,24 semiesferas,Crema de leche,,,120
+Ganache chocolate amargo con dulce de leche,24 semiesferas,Dulce de leche,,,120
+Ganache chocolate con leche y dulce de leche,24 semiesferas,Chocolate con leche,,,120
+Ganache chocolate con leche y dulce de leche,24 semiesferas,Crema de leche,,,120
+Ganache chocolate con leche y dulce de leche,24 semiesferas,Dulce de leche,,,120
+Curd de limón,24 semiesferas,Yema de huevo,,,11
+Curd de limón,24 semiesferas,Azúcar,,,120
+Curd de limón,24 semiesferas,Manteca,,,80
+Curd de limón,24 semiesferas,Jugo de limón,,,100
+Brownie mini,15 u,Manteca,,,225
+Brownie mini,15 u,Azúcar,,,450
+Brownie mini,15 u,Cacao en polvo,,,100
+Brownie mini,15 u,Polvo de hornear,,,6
+Brownie mini,15 u,Sal,,,4
+Brownie mini,15 u,Café molido,,,4
+Brownie mini,15 u,Huevo,,,4
+Brownie mini,15 u,Pasta de vainilla,,,6
+Brownie mini,15 u,Harina 0000,,,165
+Brownie mini,15 u,Chocolate con leche,,,250
+Brownie mini,15 u,Sal Maldon,,,2
+Pavlova individual,15 u,Clara de huevo,,,4
+Pavlova individual,15 u,Azúcar,,,240
+Pavlova individual,15 u,Cremor tártaro,,,2
+Pavlova individual,15 u,Pasta de vainilla,,,2
+Base sablé chocolate,15 u,Manteca,,,150
+Base sablé chocolate,15 u,Harina 0000,,,300
+Base sablé chocolate,15 u,Azúcar impalpable,,,50
+Base sablé chocolate,15 u,Huevo,,,1
+Base sablé chocolate,15 u,Cacao en polvo,,,20
+Base de galletitas,Batch,Galletitas dulces,,,500
+Base de galletitas,Batch,Manteca,,,500
+Puré de banana caramelizada,Batch,Banana,,,400
+Puré de banana caramelizada,Batch,Azúcar,,,50
+Puré de banana caramelizada,Batch,Manteca,,,30
+Puré de banana caramelizada,Batch,Gelatina sin sabor,,,8
+Cheesecake sin huevo (con gelatina),8 u (cilindro),Galletitas dulces,,,120
+Cheesecake sin huevo (con gelatina),8 u (cilindro),Manteca,,,50
+Cheesecake sin huevo (con gelatina),8 u (cilindro),Jugo de naranja,,,8
+Cheesecake sin huevo (con gelatina),8 u (cilindro),Queso crema,,,375
+Cheesecake sin huevo (con gelatina),8 u (cilindro),Azúcar,,,75
+Cheesecake sin huevo (con gelatina),8 u (cilindro),Almidón de maíz,,,10
+Cheesecake sin huevo (con gelatina),8 u (cilindro),Crema de leche,,,90
+Cheesecake sin huevo (con gelatina),8 u (cilindro),Esencia de vainilla,,,8
+Cheesecake sin huevo (con gelatina),8 u (cilindro),Jugo de limón,,,8
+Cheesecake sin huevo (con gelatina),8 u (cilindro),Gelatina sin sabor,,,8
+Budín chocolate chips (sin gluten),6 u (ring),Azúcar,,,150
+Budín chocolate chips (sin gluten),6 u (ring),Sal,,,3
+Budín chocolate chips (sin gluten),6 u (ring),Aceite neutro,,,130
+Budín chocolate chips (sin gluten),6 u (ring),Huevo,,,1
+Budín chocolate chips (sin gluten),6 u (ring),Pasta de vainilla,,,1
+Budín chocolate chips (sin gluten),6 u (ring),Crema ácida,,,105
+Budín chocolate chips (sin gluten),6 u (ring),Buttermilk,,,155
+Budín chocolate chips (sin gluten),6 u (ring),Harina sin gluten,,,300
+Budín chocolate chips (sin gluten),6 u (ring),Polvo de hornear,,,10
+Budín chocolate chips (sin gluten),6 u (ring),Ralladura de limón,,,1
+Budín chocolate chips (sin gluten),6 u (ring),Cacao en polvo,,,30
+Budín chocolate chips (sin gluten),6 u (ring),Chips de chocolate,,,110
+Budín limón y arándanos (sin gluten),6 u (ring),Azúcar,,,150
+Budín limón y arándanos (sin gluten),6 u (ring),Sal,,,3
+Budín limón y arándanos (sin gluten),6 u (ring),Aceite neutro,,,125
+Budín limón y arándanos (sin gluten),6 u (ring),Huevo,,,1
+Budín limón y arándanos (sin gluten),6 u (ring),Pasta de vainilla,,,1
+Budín limón y arándanos (sin gluten),6 u (ring),Crema ácida,,,95
+Budín limón y arándanos (sin gluten),6 u (ring),Buttermilk,,,150
+Budín limón y arándanos (sin gluten),6 u (ring),Harina sin gluten,,,300
+Budín limón y arándanos (sin gluten),6 u (ring),Polvo de hornear,,,10
+Budín limón y arándanos (sin gluten),6 u (ring),Ralladura de limón,,,1
+Budín limón y arándanos (sin gluten),6 u (ring),Arándanos,,,100
+Budín matcha (sin gluten),6 u (ring),Azúcar,,,150
+Budín matcha (sin gluten),6 u (ring),Sal,,,3
+Budín matcha (sin gluten),6 u (ring),Aceite neutro,,,125
+Budín matcha (sin gluten),6 u (ring),Huevo,,,1
+Budín matcha (sin gluten),6 u (ring),Pasta de vainilla,,,1
+Budín matcha (sin gluten),6 u (ring),Crema ácida,,,95
+Budín matcha (sin gluten),6 u (ring),Buttermilk,,,150
+Budín matcha (sin gluten),6 u (ring),Harina sin gluten,,,300
+Budín matcha (sin gluten),6 u (ring),Polvo de hornear,,,10
+Budín matcha (sin gluten),6 u (ring),Matcha en polvo,,,15
+Ganache de chocolate (2:1),24 semiesferas,Chocolate semi amargo,,,200
+Ganache de chocolate (2:1),24 semiesferas,Crema de leche,,,100
+Ganache de frambuesa,24 semiesferas,Chocolate blanco,,,150
+Ganache de frambuesa,24 semiesferas,Crema de leche,,,75
+Ganache de frambuesa,24 semiesferas,Pulpa de frambuesa,,,50
+Brownie con frutos rojos,14cm,Harina 0000,,,50
+Brownie con frutos rojos,22cm,Harina 0000,,,150
+Brownie con frutos rojos,24x24,Harina 0000,,,200
+Brownie con frutos rojos,14cm,Azúcar,,,90
+Brownie con frutos rojos,22cm,Azúcar,,,260
+Brownie con frutos rojos,24x24,Azúcar,,,350
+Brownie con frutos rojos,14cm,Huevo,,,1
+Brownie con frutos rojos,22cm,Huevo,,,3
+Brownie con frutos rojos,24x24,Huevo,,,4
+Brownie con frutos rojos,14cm,Manteca,,,45
+Brownie con frutos rojos,22cm,Manteca,,,140
+Brownie con frutos rojos,24x24,Manteca,,,180
+Brownie con frutos rojos,14cm,Chocolate semi amargo,,,65
+Brownie con frutos rojos,22cm,Chocolate semi amargo,,,190
+Brownie con frutos rojos,24x24,Chocolate semi amargo,,,250
+Brownie con frutos rojos,14cm,Polvo de hornear,,,1
+Brownie con frutos rojos,22cm,Polvo de hornear,,,4
+Brownie con frutos rojos,24x24,Polvo de hornear,,,5
+Brownie con frutos rojos,14cm,Cacao en polvo,,,10
+Brownie con frutos rojos,22cm,Cacao en polvo,,,30
+Brownie con frutos rojos,24x24,Cacao en polvo,,,40
+Brownie con frutos rojos,14cm,Dulce de leche,,,200
+Brownie con frutos rojos,22cm,Dulce de leche,,,600
+Brownie con frutos rojos,24x24,Dulce de leche,,,800
+Brownie con frutos rojos,14cm,Crema de leche,,,100
+Brownie con frutos rojos,22cm,Crema de leche,,,300
+Brownie con frutos rojos,24x24,Crema de leche,,,800
+Brownie con frutos rojos,14cm,Azúcar impalpable,,,20
+Brownie con frutos rojos,22cm,Azúcar impalpable,,,50
+Brownie con frutos rojos,24x24,Azúcar impalpable,,,130
+Brownie con frutos rojos,14cm,Frutos rojos,,,100
+Brownie con frutos rojos,22cm,Frutos rojos,,,200
+Brownie con frutos rojos,24x24,Frutos rojos,,,300
+Brownie con merengue y Oreo,22cm,Harina 0000,,,150
+Brownie con merengue y Oreo,22cm,Azúcar,,,260
+Brownie con merengue y Oreo,22cm,Huevo,,,3
+Brownie con merengue y Oreo,22cm,Manteca,,,140
+Brownie con merengue y Oreo,22cm,Chocolate semi amargo,,,190
+Brownie con merengue y Oreo,22cm,Polvo de hornear,,,4
+Brownie con merengue y Oreo,22cm,Cacao en polvo,,,30
+Brownie con merengue y Oreo,22cm,Dulce de leche,,,600
+Brownie con merengue y Oreo,22cm,Crema de leche,,,300
+Brownie con merengue y Oreo,22cm,Azúcar impalpable,,,50
+Brownie con merengue y Oreo,22cm,Clara de huevo,,,7
+Brownie con merengue y Oreo,22cm,Azúcar,,,400
+Brownie con merengue y Oreo,22cm,Chocolate blanco,,,100
+Brownie con merengue y Oreo,22cm,Oreo,,,60
+Cheesecake chocolate blanco y frambuesa,14cm,Queso crema,,,300
+Cheesecake chocolate blanco y frambuesa,20cm,Queso crema,,,450
+Cheesecake chocolate blanco y frambuesa,22-24cm,Queso crema,,,600
+Cheesecake chocolate blanco y frambuesa,XXL,Queso crema,,,750
+Cheesecake chocolate blanco y frambuesa,14cm,Crema de leche,,,75
+Cheesecake chocolate blanco y frambuesa,20cm,Crema de leche,,,110
+Cheesecake chocolate blanco y frambuesa,22-24cm,Crema de leche,,,150
+Cheesecake chocolate blanco y frambuesa,XXL,Crema de leche,,,180
+Cheesecake chocolate blanco y frambuesa,14cm,Huevo,,,1
+Cheesecake chocolate blanco y frambuesa,20cm,Huevo,,,2
+Cheesecake chocolate blanco y frambuesa,22-24cm,Huevo,,,2
+Cheesecake chocolate blanco y frambuesa,XXL,Huevo,,,3
+Cheesecake chocolate blanco y frambuesa,14cm,Almidón de maíz,,,10
+Cheesecake chocolate blanco y frambuesa,20cm,Almidón de maíz,,,15
+Cheesecake chocolate blanco y frambuesa,22-24cm,Almidón de maíz,,,20
+Cheesecake chocolate blanco y frambuesa,XXL,Almidón de maíz,,,20
+Cheesecake chocolate blanco y frambuesa,14cm,Chocolate blanco,,,50
+Cheesecake chocolate blanco y frambuesa,20cm,Chocolate blanco,,,75
+Cheesecake chocolate blanco y frambuesa,22-24cm,Chocolate blanco,,,100
+Cheesecake chocolate blanco y frambuesa,XXL,Chocolate blanco,,,150
+Cheesecake chocolate blanco y frambuesa,14cm,Azúcar,,,50
+Cheesecake chocolate blanco y frambuesa,20cm,Azúcar,,,75
+Cheesecake chocolate blanco y frambuesa,22-24cm,Azúcar,,,100
+Cheesecake chocolate blanco y frambuesa,XXL,Azúcar,,,150
+Cheesecake chocolate blanco y frambuesa,14cm,Oreo,,,115
+Cheesecake chocolate blanco y frambuesa,20cm,Oreo,,,235
+Cheesecake chocolate blanco y frambuesa,22-24cm,Oreo,,,235
+Cheesecake chocolate blanco y frambuesa,XXL,Oreo,,,350
+Cheesecake chocolate blanco y frambuesa,14cm,Manteca,,,50
+Cheesecake chocolate blanco y frambuesa,20cm,Manteca,,,100
+Cheesecake chocolate blanco y frambuesa,22-24cm,Manteca,,,100
+Cheesecake chocolate blanco y frambuesa,XXL,Manteca,,,100
+Cheesecake chocolate blanco y frambuesa,14cm,Frambuesas,,,50
+Cheesecake chocolate blanco y frambuesa,20cm,Frambuesas,,,100
+Cheesecake chocolate blanco y frambuesa,22-24cm,Frambuesas,,,150
+Cheesecake chocolate blanco y frambuesa,XXL,Frambuesas,,,150
+Cheesecake chocolate blanco y frambuesa,14cm,Crema de leche,,,150
+Cheesecake chocolate blanco y frambuesa,20cm,Crema de leche,,,200
+Cheesecake chocolate blanco y frambuesa,22-24cm,Crema de leche,,,250
+Cheesecake chocolate blanco y frambuesa,XXL,Crema de leche,,,250
+Cheesecake chocolate blanco y frambuesa,14cm,Azúcar impalpable,,,25
+Cheesecake chocolate blanco y frambuesa,20cm,Azúcar impalpable,,,30
+Cheesecake chocolate blanco y frambuesa,22-24cm,Azúcar impalpable,,,40
+Cheesecake chocolate blanco y frambuesa,XXL,Azúcar impalpable,,,50
+Cheesecake chocolate semiamargo,14cm,Queso crema,,,300
+Cheesecake chocolate semiamargo,20cm,Queso crema,,,450
+Cheesecake chocolate semiamargo,22-24cm,Queso crema,,,600
+Cheesecake chocolate semiamargo,XXL,Queso crema,,,750
+Cheesecake chocolate semiamargo,18cm,Queso crema,,,450
+Cheesecake chocolate semiamargo,14cm,Crema de leche,,,75
+Cheesecake chocolate semiamargo,20cm,Crema de leche,,,110
+Cheesecake chocolate semiamargo,22-24cm,Crema de leche,,,150
+Cheesecake chocolate semiamargo,XXL,Crema de leche,,,180
+Cheesecake chocolate semiamargo,18cm,Crema de leche,,,110
+Cheesecake chocolate semiamargo,14cm,Huevo,,,1
+Cheesecake chocolate semiamargo,20cm,Huevo,,,2
+Cheesecake chocolate semiamargo,22-24cm,Huevo,,,2
+Cheesecake chocolate semiamargo,XXL,Huevo,,,3
+Cheesecake chocolate semiamargo,18cm,Huevo,,,2
+Cheesecake chocolate semiamargo,14cm,Almidón de maíz,,,10
+Cheesecake chocolate semiamargo,20cm,Almidón de maíz,,,15
+Cheesecake chocolate semiamargo,22-24cm,Almidón de maíz,,,20
+Cheesecake chocolate semiamargo,XXL,Almidón de maíz,,,20
+Cheesecake chocolate semiamargo,18cm,Almidón de maíz,,,15
+Cheesecake chocolate semiamargo,14cm,Chocolate semi amargo,,,50
+Cheesecake chocolate semiamargo,20cm,Chocolate semi amargo,,,75
+Cheesecake chocolate semiamargo,22-24cm,Chocolate semi amargo,,,100
+Cheesecake chocolate semiamargo,XXL,Chocolate semi amargo,,,150
+Cheesecake chocolate semiamargo,18cm,Chocolate semi amargo,,,100
+Cheesecake chocolate semiamargo,14cm,Azúcar,,,50
+Cheesecake chocolate semiamargo,20cm,Azúcar,,,75
+Cheesecake chocolate semiamargo,22-24cm,Azúcar,,,100
+Cheesecake chocolate semiamargo,XXL,Azúcar,,,150
+Cheesecake chocolate semiamargo,18cm,Azúcar,,,75
+Cheesecake chocolate semiamargo,14cm,Oreo,,,115
+Cheesecake chocolate semiamargo,20cm,Oreo,,,235
+Cheesecake chocolate semiamargo,22-24cm,Oreo,,,235
+Cheesecake chocolate semiamargo,XXL,Oreo,,,350
+Cheesecake chocolate semiamargo,18cm,Oreo,,,235
+Cheesecake chocolate semiamargo,14cm,Manteca,,,50
+Cheesecake chocolate semiamargo,20cm,Manteca,,,100
+Cheesecake chocolate semiamargo,22-24cm,Manteca,,,100
+Cheesecake chocolate semiamargo,XXL,Manteca,,,100
+Cheesecake chocolate semiamargo,18cm,Manteca,,,100
+Cheesecake chocolate semiamargo,14cm,Cacao en polvo,,,50
+Cheesecake chocolate semiamargo,20cm,Cacao en polvo,,,20
+Cheesecake chocolate semiamargo,22-24cm,Cacao en polvo,,,30
+Cheesecake chocolate semiamargo,XXL,Cacao en polvo,,,50
+Cheesecake chocolate semiamargo,18cm,Cacao en polvo,,,20
+Cheesecake chocolate semiamargo,14cm,Crema de leche,,,150
+Cheesecake chocolate semiamargo,20cm,Crema de leche,,,200
+Cheesecake chocolate semiamargo,22-24cm,Crema de leche,,,200
+Cheesecake chocolate semiamargo,XXL,Crema de leche,,,250
+Cheesecake chocolate semiamargo,18cm,Crema de leche,,,200
+Cheesecake chocolate semiamargo,14cm,Azúcar impalpable,,,25
+Cheesecake chocolate semiamargo,20cm,Azúcar impalpable,,,30
+Cheesecake chocolate semiamargo,22-24cm,Azúcar impalpable,,,30
+Cheesecake chocolate semiamargo,XXL,Azúcar impalpable,,,50
+Cheesecake chocolate semiamargo,18cm,Azúcar impalpable,,,30
+Cheesecake chocolate semiamargo,14cm,Cacao en polvo,,,15
+Cheesecake chocolate semiamargo,20cm,Cacao en polvo,,,20
+Cheesecake chocolate semiamargo,22-24cm,Cacao en polvo,,,20
+Cheesecake chocolate semiamargo,XXL,Cacao en polvo,,,20
+Cheesecake chocolate semiamargo,18cm,Cacao en polvo,,,20
+Cheesecake chocolate semiamargo,14cm,Crema de leche,,,50
+Cheesecake chocolate semiamargo,20cm,Crema de leche,,,100
+Cheesecake chocolate semiamargo,22-24cm,Crema de leche,,,100
+Cheesecake chocolate semiamargo,XXL,Crema de leche,,,100
+Cheesecake chocolate semiamargo,18cm,Crema de leche,,,60
+Cheesecake chocolate semiamargo,14cm,Chocolate semi amargo,,,50
+Cheesecake chocolate semiamargo,20cm,Chocolate semi amargo,,,50
+Cheesecake chocolate semiamargo,22-24cm,Chocolate semi amargo,,,50
+Cheesecake chocolate semiamargo,XXL,Chocolate semi amargo,,,50
+Cheesecake chocolate semiamargo,18cm,Chocolate semi amargo,,,30
+Cheesecake NY con frutos rojos,14cm,Queso crema,,,300
+Cheesecake NY con frutos rojos,20cm,Queso crema,,,600
+Cheesecake NY con frutos rojos,22-24cm,Queso crema,,,750
+Cheesecake NY con frutos rojos,14cm,Crema de leche,,,75
+Cheesecake NY con frutos rojos,20cm,Crema de leche,,,150
+Cheesecake NY con frutos rojos,22-24cm,Crema de leche,,,180
+Cheesecake NY con frutos rojos,14cm,Huevo,,,1
+Cheesecake NY con frutos rojos,20cm,Huevo,,,2
+Cheesecake NY con frutos rojos,22-24cm,Huevo,,,2
+Cheesecake NY con frutos rojos,14cm,Almidón de maíz,,,10
+Cheesecake NY con frutos rojos,20cm,Almidón de maíz,,,20
+Cheesecake NY con frutos rojos,22-24cm,Almidón de maíz,,,20
+Cheesecake NY con frutos rojos,14cm,Azúcar,,,50
+Cheesecake NY con frutos rojos,20cm,Azúcar,,,120
+Cheesecake NY con frutos rojos,22-24cm,Azúcar,,,150
+Cheesecake NY con frutos rojos,14cm,Galletitas Maná (paquete),,,1
+Cheesecake NY con frutos rojos,20cm,Galletitas Maná (paquete),,,2
+Cheesecake NY con frutos rojos,22-24cm,Galletitas Maná (paquete),,,2
+Cheesecake NY con frutos rojos,14cm,Manteca,,,50
+Cheesecake NY con frutos rojos,20cm,Manteca,,,100
+Cheesecake NY con frutos rojos,22-24cm,Manteca,,,100
+Cheesecake NY con frutos rojos,14cm,Pulpa de frambuesa,,,100
+Cheesecake NY con frutos rojos,20cm,Pulpa de frambuesa,,,200
+Cheesecake NY con frutos rojos,22-24cm,Pulpa de frambuesa,,,200
+Cheesecake NY con frutos rojos,14cm,Azúcar,,,30
+Cheesecake NY con frutos rojos,20cm,Azúcar,,,70
+Cheesecake NY con frutos rojos,22-24cm,Azúcar,,,70
+Cheesecake NY con frutos rojos,14cm,Frutos rojos,,,100
+Cheesecake NY con frutos rojos,20cm,Frutos rojos,,,250
+Cheesecake NY con frutos rojos,22-24cm,Frutos rojos,,,300
+Genoise,20cm x6,Huevo,,,6
+Genoise,20cm x2,Huevo,,,2
+Genoise,20cm x6,Azúcar,,,180
+Genoise,20cm x2,Azúcar,,,70
+Genoise,20cm x6,Harina 0000,,,180
+Genoise,20cm x2,Harina 0000,,,70
+Genoise,20cm x2,Manteca,,,20
+Genoise,20cm x2,Leche,,,35
+Arrollado,20cm,Huevo,,,3
+Arrollado,20cm,Azúcar,,,90
+Arrollado,20cm,Harina 0000,,,90
+Genoise con frutillas,20cm,,Genoise,20cm x6,1
+Genoise con frutillas,20cm,Crema de leche,,,800
+Genoise con frutillas,20cm,Frutillas,,,500
+Chajá,20cm,Crema de leche,,,400
+Chajá,20cm,Azúcar impalpable,,,100
+Chajá,20cm,Dulce de leche,,,500
+Chajá,20cm,Durazno en lata,,,1
+Chajá,20cm,,Genoise,20cm x6,1
+Chajá,20cm,,Arrollado,20cm,1
+Carrot cake,20x30,Harina 0000,,,300
+Carrot cake,20x30,Aceite neutro,,,350
+Carrot cake,20x30,Azúcar,,,240
+Carrot cake,20x30,Azúcar mascabo,,,240
+Carrot cake,20x30,Huevo,,,5
+Carrot cake,20x30,Zanahoria,,,360
+Carrot cake,20x30,Nueces,,,100
+Carrot cake,20x30,Crema de leche,,,300
+Carrot cake,20x30,Queso crema,,,600
+Carrot cake,20x30,Azúcar impalpable,,,300
+Torta Oreo,14cm,Oreo,,,235
+Torta Oreo,20cm,Oreo,,,470
+Torta Oreo,22-24cm,Oreo,,,700
+Torta Oreo,14cm,Crema de leche,,,240
+Torta Oreo,20cm,Crema de leche,,,600
+Torta Oreo,22-24cm,Crema de leche,,,600
+Torta Oreo,14cm,Azúcar impalpable,,,40
+Torta Oreo,20cm,Azúcar impalpable,,,100
+Torta Oreo,22-24cm,Azúcar impalpable,,,100
+Torta Oreo,14cm,Dulce de leche,,,400
+Torta Oreo,20cm,Dulce de leche,,,1500
+Torta Oreo,22-24cm,Dulce de leche,,,1500
+Torta Oreo,14cm,Manteca,,,80
+Torta Oreo,20cm,Manteca,,,160
+Torta Oreo,22-24cm,Manteca,,,240
+Sablée de almendras,14cm,Manteca,,,75
+Sablée de almendras,20cm,Manteca,,,150
+Sablée de almendras,22cm,Manteca,,,225
+Sablée de almendras,14cm,Harina 0000,,,75
+Sablée de almendras,20cm,Harina 0000,,,250
+Sablée de almendras,22cm,Harina 0000,,,300
+Sablée de almendras,14cm,Azúcar impalpable,,,50
+Sablée de almendras,20cm,Azúcar impalpable,,,100
+Sablée de almendras,22cm,Azúcar impalpable,,,50
+Sablée de almendras,14cm,Huevo,,,1
+Sablée de almendras,20cm,Huevo,,,1
+Sablée de almendras,22cm,Huevo,,,2
+Sablée de almendras,14cm,Polvo de hornear,,,10
+Sablée de almendras,20cm,Polvo de hornear,,,10
+Sablée de almendras,22cm,Polvo de hornear,,,20
+Sablée de almendras,14cm,Harina de almendras,,,50
+Sablée de almendras,20cm,Harina de almendras,,,100
+Sablée de almendras,22cm,Harina de almendras,,,150
+Sablée de almendras,14cm,Almendras,,,50
+Sablée de almendras,20cm,Almendras,,,100
+Sablée de almendras,22cm,Almendras,,,150
+Sablée de almendras,14cm,Dulce de leche,,,400
+Sablée de almendras,20cm,Dulce de leche,,,1500
+Sablée de almendras,22cm,Dulce de leche,,,1700
+Sablée de almendras,14cm,Crema de leche,,,240
+Sablée de almendras,20cm,Crema de leche,,,600
+Sablée de almendras,22cm,Crema de leche,,,800
+Sablée de almendras,14cm,Azúcar impalpable,,,40
+Sablée de almendras,20cm,Azúcar impalpable,,,100
+Sablée de almendras,22cm,Azúcar impalpable,,,200
+Sablée de almendras,14cm,Frutos rojos,,,200
+Sablée de almendras,20cm,Frutos rojos,,,400
+Sablée de almendras,22cm,Frutos rojos,,,500
+Scones de queso,Batch,Harina 0000,,,300
+Scones de queso,Batch,Manteca,,,150
+Scones de queso,Batch,Queso reggianito,,,150
+Scones de queso,Batch,Crema de leche,,,100
+Scones de queso,Batch,Huevo,,,1
+Masa sablée,Batch,Manteca,,,150
+Masa sablée,Batch,Harina 0000,,,500
+Masa sablée,Batch,Azúcar impalpable,,,100
+Masa sablée,Batch,Huevo,,,1
+Masa frolla,Batch,Manteca,,,200
+Masa frolla,Batch,Harina 0000,,,400
+Masa frolla,Batch,Azúcar impalpable,,,120
+Masa frolla,Batch,Huevo,,,2
+Pan de papa,Batch,Harina 000,,,500
+Pan de papa,Batch,Levadura fresca,,,50
+Pan de papa,Batch,Huevo,,,1
+Pan de papa,Batch,Puré de papa instantáneo,,,5
+Pan de papa,Batch,Manteca,,,40
+Pan de papa,Batch,Extracto de malta,,,20
+Medialunas de grasa,Batch,Harina 0000,,,330
+Medialunas de grasa,Batch,Levadura fresca,,,2
+Medialunas de grasa,Batch,Azúcar,,,20
+Medialunas de grasa,Batch,Margarina de hojaldre,,,65
+Medialunas de grasa,Batch,Grasa,,,65
+Medialunas de grasa,Batch,Harina 0000,,,35
+Danesas,Batch,Harina 0000,,,250
+Danesas,Batch,Azúcar,,,40
+Danesas,Batch,Levadura fresca,,,12
+Danesas,Batch,Manteca,,,50
+Danesas,Batch,Margarina de hojaldre,,,125
+Trufas,Batch,Crema de leche,,,125
+Trufas,Batch,Glucosa,,,25
+Trufas,Batch,Chocolate con leche,,,100
+Trufas,Batch,Chocolate semi amargo,,,150
+Trufas,Batch,Manteca,,,30
+Trufas,Batch,Cacao en polvo,,,100
+Trufas,Batch,Chocolate con leche,,,200
+Bombones de molde,Batch,Chocolate blanco,,,300
+Bombones de molde,Batch,Dulce de leche,,,200
+Marroc,Batch,Chocolate blanco,,,100
+Marroc,Batch,Chocolate semi amargo,,,100
+Marroc,Batch,Pasta de maní,,,100
+Cookies de chips (Excel),Batch,Manteca,,,150
+Cookies de chips (Excel),Batch,Azúcar negra,,,120
+Cookies de chips (Excel),Batch,Azúcar impalpable,,,135
+Cookies de chips (Excel),Batch,Huevo,,,2
+Cookies de chips (Excel),Batch,Harina 0000,,,270
+Cookies de chips (Excel),Batch,Chips de chocolate,,,250
+Budín clásico,Batch,Manteca,,,250
+Budín clásico,Batch,Harina 0000,,,250
+Budín clásico,Batch,Azúcar,,,250
+Budín clásico,Batch,Huevo,,,5
+New York cheesecake,14cm,Galletitas dulces,,,95
+New York cheesecake,14cm,Manteca,,,40
+New York cheesecake,14cm,Licor de naranjas,,,6
+New York cheesecake,14cm,Queso crema,,,305
+New York cheesecake,14cm,Azúcar,,,60
+New York cheesecake,14cm,Almidón de maíz,,,10
+New York cheesecake,14cm,Yema de huevo,,,1
+New York cheesecake,14cm,Huevo,,,1
+New York cheesecake,14cm,Crema de leche,,,75
+New York cheesecake,14cm,Esencia de vainilla,,,6
+New York cheesecake,14cm,Jugo de limón,,,6
+New York cheesecake,20cm,Galletitas dulces,,,200
+New York cheesecake,20cm,Manteca,,,85
+New York cheesecake,20cm,Licor de naranjas,,,12
+New York cheesecake,20cm,Queso crema,,,620
+New York cheesecake,20cm,Azúcar,,,125
+New York cheesecake,20cm,Almidón de maíz,,,15
+New York cheesecake,20cm,Yema de huevo,,,1
+New York cheesecake,20cm,Huevo,,,2
+New York cheesecake,20cm,Crema de leche,,,150
+New York cheesecake,20cm,Esencia de vainilla,,,12
+New York cheesecake,20cm,Jugo de limón,,,12
+Curd de maracuyá,14cm,Yema de huevo,,,2
+Curd de maracuyá,14cm,Azúcar,,,40
+Curd de maracuyá,14cm,Manteca,,,30
+Curd de maracuyá,14cm,Jugo de maracuyá,,,30
+Curd de maracuyá,20cm,Yema de huevo,,,4
+Curd de maracuyá,20cm,Azúcar,,,85
+Curd de maracuyá,20cm,Manteca,,,65
+Curd de maracuyá,20cm,Jugo de maracuyá,,,65
+Ganache de chiffon,24cm,Chocolate cobertura amargo,,,300
+Ganache de chiffon,24cm,Chocolate cobertura con leche,,,300
+Ganache de chiffon,24cm,Crema de leche,,,300
+Chiffon de chocolate,24cm,Yema de huevo,,,12
+Chiffon de chocolate,24cm,Chocolate cobertura amargo,,,305
+Chiffon de chocolate,24cm,Leche,,,245
+Chiffon de chocolate,24cm,Extracto de vainilla,,,12
+Chiffon de chocolate,24cm,Harina de torta (cake flour),,,245
+Chiffon de chocolate,24cm,Cacao en polvo,,,60
+Chiffon de chocolate,24cm,Polvo de hornear,,,4
+Chiffon de chocolate,24cm,Clara de huevo,,,12
+Chiffon de chocolate,24cm,Azúcar,,,305
+Chiffon de chocolate,24cm,,Ganache de chiffon,24cm,1
+Chiffon de chocolate,24cm,Dulce de leche,,,1500

@@ -64,7 +64,8 @@ public class RecipeSize
     public int Id { get; set; }
     public int RecipeId { get; set; }
     public Recipe? Recipe { get; set; }
-    public string Name { get; set; } = "";        // e.g. "14cm", "20cm", "24x24"
+    public int SizeId { get; set; }
+    public Size? Size { get; set; }
     public int Portions { get; set; }
     public decimal LaborHours { get; set; }
     public int? LaborRateId { get; set; }
@@ -95,6 +96,7 @@ public class Product
     public string Name { get; set; } = "";
     public int? RecipeSizeId { get; set; }
     public RecipeSize? RecipeSize { get; set; }
+    public decimal RecipeFraction { get; set; } = 1;   // 1 = whole, 0.25 = quarter
     public decimal Price { get; set; }
     public bool Active { get; set; } = true;
 }
